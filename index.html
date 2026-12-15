@@ -9,45 +9,39 @@
 <script defer src="motion.js"></script>
 </head>
 <body id="haut">
-<div class="progress"></div>
-<nav class="wrap"><a class="brand" href="#haut"><span>✳</span> Axel Gilbert</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a class="button" href="#contact">Contact <b>↗</b></a></nav>
+<nav><a href="#haut" class="brand">AG.</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></nav>
 <main>
-<header class="wrap">
-<div class="intro">
-<small>Ingénierie informatique · Indépendant</small>
-<h1><span>Axel</span> <em>Gilbert.</em></h1>
-<p>Je conçois vos sites et logiciels sur mesure. Je m’occupe aussi de l’infrastructure qui les fait tourner, du réseau à la mise en production.</p>
-<div class="actions"><a class="button" href="#projets">Mes projets <b>↓</b></a><a href="#competences">Mes compétences</a></div>
-</div>
-<div class="portrait"><img src="axel.webp" fetchpriority="high" width="1122" height="1402" alt="Axel Gilbert, souriant en polo blanc"></div>
+<header>
+<picture><source srcset="portrait.webp" type="image/webp"><img src="portrait.png" alt="Axel Gilbert" fetchpriority="high"></picture>
+<div class="intro"><h1><span>Axel Gilbert.</span></h1>
+<p>Indépendant en ingénierie informatique<br>Développement logiciel &amp; infrastructure</p></div>
+<a class="down" href="#projets" aria-label="Voir les projets">↓</a>
 </header>
-<section class="wrap" id="projets">
-<h2 data-in>Projets <em>choisis.</em></h2>
-<div class="grid">
-<a data-in href="https://gilbert-piscines.fr/">
-<figure class="pool"><img src="gilbert.png" alt=""></figure>
-<small>Site vitrine</small><h3>Gilbert Piscines <b>↗</b></h3>
-<p>J’ai conçu le site pour que les visiteurs puissent explorer les réalisations du pisciniste et le contacter pour leur propre projet.</p></a>
-<a data-in href="https://aikip.fr/">
-<figure class="hr"><img src="aikip.png" alt=""></figure>
-<small>SaaS · Ressources humaines</small><h3>aiKip <b>↗</b></h3>
-<p>J’ai développé un logiciel de recrutement qui permet aux équipes RH de publier leurs offres, de suivre les candidatures et de planifier les entretiens au même endroit.</p></a>
-<a data-in href="https://github.com/axel-gilbert/mimi">
-<figure class="heart"><img src="mimi.png" alt=""></figure>
-<small>Windows · Réseau local</small><h3>Mimi <b>↗</b></h3>
-<p>Une touche suffit pour envoyer un cœur sur l’écran d’un proche. Avec Mimi, les deux ordinateurs communiquent directement sur le réseau local.</p></a>
+<section id="projets">
+<h2>Projets</h2>
+<div class="index">
+<div class="project" data-in><button aria-haspopup="dialog"><span>Gilbert Piscines.</span><small>Site vitrine</small></button>
+<figure><img src="gilbert.png" alt=""></figure>
+<template><h3>Gilbert Piscines.</h3><p>J’ai conçu le site pour que les visiteurs puissent explorer les réalisations du pisciniste et le contacter pour leur propre projet.</p><a href="https://gilbert-piscines.fr/">Visiter le site ↗</a></template></div>
+<div class="project" data-in><button aria-haspopup="dialog"><span>aiKip.</span><small>SaaS · Ressources humaines</small></button>
+<figure><img src="aikip.png" alt=""></figure>
+<template><h3>aiKip.</h3><p>J’ai développé un logiciel de recrutement qui permet aux équipes RH de publier leurs offres, de suivre les candidatures et de planifier les entretiens au même endroit.</p><a href="https://aikip.fr/">Visiter le site ↗</a></template></div>
+<div class="project" data-in><button aria-haspopup="dialog"><span>Mimi.</span><small>Windows · Réseau local</small></button>
+<figure><img src="mimi.png" alt=""></figure>
+<template><h3>Mimi.</h3><p>Une touche suffit pour envoyer un cœur sur l’écran d’un proche. Avec Mimi, les deux ordinateurs communiquent directement sur le réseau local.</p><a href="https://github.com/axel-gilbert/mimi">Voir sur GitHub ↗</a></template></div>
 </div></section>
 <section id="competences"><div class="wrap expertise">
-<h2 data-in>Mes <em>compétences.</em></h2>
+<h2 data-in>Compétences</h2>
 <div>
 <article data-in><small>01</small><div><h3>Systèmes et réseaux</h3><p>J’administre les serveurs Windows et Linux, configure les réseaux et gère les accès des utilisateurs.</p><small>Windows · Linux · Administration réseau</small></div></article>
-<article data-in><small>02</small><div><h3>DevOps et cloud</h3><p>Je configure les environnements cloud et automatise les tests et les déploiements à chaque évolution du code.</p><small>CI/CD · Cloud · Automatisation</small></div></article>
+<article data-in><small>02</small><div><h3>DevOps &amp; cloud</h3><p>Je configure les environnements cloud et automatise les tests et les déploiements à chaque évolution du code.</p><small>CI/CD · Cloud · Automatisation</small></div></article>
 <article data-in><small>03</small><div><h3>Sites vitrines</h3><p>Je structure les pages autour des questions de vos clients et développe une interface adaptée au mobile comme à l’ordinateur.</p><small>HTML · CSS · JavaScript</small></div></article>
 <article data-in><small>04</small><div><h3>Logiciels sur mesure</h3><p>Je pars de vos méthodes de travail pour concevoir les écrans, organiser les données et connecter le logiciel à vos outils existants.</p><small>Python · C# · Svelte · API</small></div></article>
 </div></div></section>
 </main>
-<footer class="wrap" id="contact">
-<div data-in><small>Contact</small><h2>Un projet <em>en tête ?</em></h2>
-<a class="button" href="https://www.linkedin.com/in/axelgilbert/">M’écrire sur LinkedIn <b>↗</b></a></div>
-<div class="bottom"><strong>Axel Gilbert</strong><a href="https://github.com/axel-gilbert">GitHub ↗</a><a href="#haut">Retour en haut ↑</a></div>
-</footer></body></html>
+<footer id="contact"><h2>Contact</h2>
+<a data-in href="https://www.linkedin.com/in/axelgilbert/">LinkedIn ↗</a>
+<a data-in href="https://github.com/axel-gilbert">GitHub ↗</a>
+<div>Axel Gilbert <a href="#haut">Retour en haut ↑</a></div></footer>
+<dialog aria-label="Détail du projet"><form method="dialog"><button>Fermer ×</button></form><div></div></dialog>
+</body></html>
