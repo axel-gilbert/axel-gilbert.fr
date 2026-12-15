@@ -33,12 +33,18 @@ figure img,dialog img{width:55%;filter:grayscale(1) brightness(.6)}
 .project:not(.active) button{color:#aaa}
 .project.active span{transform:translateX(1.2vw)}
 .project small{align-self:flex-end;margin-bottom:1vw;text-shadow:0 1px 5px #111}
-#competences{background:#fafafa;color:#111;display:grid;grid-template-columns:30% 70%;align-items:start}
-#competences h2{position:sticky;top:17vh}
+.listing{background:#fafafa;color:#111;display:grid;grid-template-columns:30% 70%;align-items:start}
+.listing h2{position:sticky;top:17vh}
 article{border-top:1px solid #bbb;display:flex;gap:4vw;padding:4vh 0 6vh}
 article h3{font-size:4.4vw;letter-spacing:-.065em}
 article p,dialog p{max-width:45ch;line-height:1.4;font-size:clamp(17px,1.45vw,26px);margin:1.2em 0}
-article small{color:#555}
+article small{color:#555;white-space:nowrap}
+article p{margin-bottom:0}
+.listing + .listing{padding-top:4vh;scroll-margin-top:12vh}
+.resume article{justify-content:space-between;align-items:baseline}
+.resume h3{font-size:clamp(24px,3vw,54px);letter-spacing:-.055em}
+.resume p{margin-top:.6em;color:#555}
+@media(max-width:370px){body nav{gap:2.6vw;font-size:12px;padding-inline:4%}}
 footer{padding-bottom:6vh}
 footer h2{margin-bottom:10vh}
 footer>a{display:block;width:fit-content}
@@ -68,8 +74,8 @@ section,footer{padding:14vh 7%}
 .project button:before{position:static;margin-bottom:6px}
 .project small{align-self:flex-start;margin:12px 0 0}
 figure{inset:0 0 0 auto;width:68%}
-#competences{display:block}
-#competences h2{position:static;margin-bottom:8vh}
+.listing{display:block}
+.listing h2{position:static;margin-bottom:8vh}
 article h3{font-size:8vw}
 dialog div{display:block}
 dialog h3{font-size:11vw}
