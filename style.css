@@ -43,6 +43,9 @@ article p{margin-bottom:0}
 .listing + .listing{padding-top:4vh;scroll-margin-top:12vh}
 .resume article{justify-content:space-between;align-items:baseline}
 .resume h3{font-size:clamp(24px,3vw,54px);letter-spacing:-.055em}
+#diplomes article{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:clamp(16px,4vw,70px);padding:clamp(24px,3vw,48px) 0}
+#diplomes h3{font-size:clamp(20px,2.25vw,40px);line-height:1.15;letter-spacing:-.04em;text-wrap:balance}
+#diplomes small{font-variant-numeric:tabular-nums}
 .resume p{margin-top:.6em;color:#555}
 @media(max-width:370px){body nav{gap:2.6vw;font-size:12px;padding-inline:4%}}
 footer{padding-bottom:6vh}
