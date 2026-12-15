@@ -1,119 +1,53 @@
 <!doctype html>
 <html lang="fr">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Axel Gilbert — Ingénierie informatique | Indépendant</title>
-<meta name="description" content="Axel Gilbert, indépendant en ingénierie informatique. Découvrez mes réalisations en développement web, logiciel SaaS et communication réseau.">
-<style>
-*{box-sizing:border-box}
-body{margin:auto;width:min(88%,1210px);background:#f8f7f2;color:#191916;font:16px Arial,sans-serif}
-a{color:inherit;text-decoration:none}
-a:hover{color:#bd3810}
-nav,header,footer,.title{display:flex;align-items:center;justify-content:space-between}
-nav{height:92px;border-bottom:1px solid #cccac3;font-size:15px;gap:3vw}
-.logo{margin-right:auto;font-size:23px;font-weight:bold;letter-spacing:-1.3px}
-.logo:before{content:"✳";color:#f54c17;margin-right:8px;font-size:30px;vertical-align:middle}
-.button{background:#191916;color:white;padding:15px 23px;border-radius:32px;display:inline-block;font-size:15px}
-.button:hover{background:#bd3810;color:white}
-header{padding:6vw 0 7vw;position:relative}
-small{font:13px monospace;text-transform:uppercase;letter-spacing:.08em}
-h1,h2,h3{letter-spacing:-.065em;margin:0}
-h1{font-size:clamp(54px,7vw,98px);line-height:.96;margin:25px 0}
-em{font-family:Georgia,serif;font-weight:400;color:#d84313}
-p{line-height:1.55;color:#55554e;margin:12px 0 24px}
-header p{width:min(44vw,460px)}header p,footer p{font-size:19px;max-width:460px}
-canvas{width:44%;aspect-ratio:1;position:absolute;right:-2%;pointer-events:none}
-section,footer{border-top:1px solid #cccac3;padding:42px 0 80px}
-h2{font-size:clamp(38px,4vw,60px)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
-figure{margin:0 0 22px;aspect-ratio:1.46;border-radius:14px;display:grid;place-items:center;overflow:hidden;container-type:inline-size}
-figure>*{transition:transform .35s}
-a:hover figure>*{transform:scale(1.09)}
-.pink{background:radial-gradient(ellipse at center,#ffe7ed,#ffb5ce)}
-.pink svg{width:42%;filter:drop-shadow(0 10px 0 #ab1647) drop-shadow(0 16px 13px #c6467555);transform:rotate(-9deg)}
-.pool{background:linear-gradient(145deg,#008699,#064262);color:white}
-.pool div{text-align:center;font:14cqw Georgia,serif;line-height:1}
-.pool span{display:block;font:3.4cqw Arial;letter-spacing:.55em;padding-left:.55em;margin-top:3cqw}
-.pool svg{display:block;width:21cqw;margin:0 auto 3cqw}
-.hr{background:radial-gradient(circle at 85% 15%,#f4edff,transparent 58%),linear-gradient(120deg,#c7bcff,#dfdcff);color:#25194c}
-.hr b{font-size:21cqw;letter-spacing:-.08em}
-.hr span{color:#7146ea}
-h3{font-size:29px;letter-spacing:-.04em}
-h3 span{float:right;font-weight:400}
-footer{gap:25px;flex-wrap:wrap}
-@media(max-width:760px){
-.grid{grid-template-columns:1fr;gap:28px}
-nav a:nth-child(3){display:none}
-nav{height:74px;font-size:13px}
-.logo{font-size:18px}
-.logo:before{font-size:21px;margin-right:4px}
-nav .button{padding:11px;font-size:13px}
-header p{width:auto}header{display:block;padding:54px 0 0}
-canvas{position:static;width:85%;display:block;margin:auto}
-h1{font-size:12vw}
-.title small{display:none}
-section{padding:32px 0 52px}
-}
-</style>
-<nav><a class="logo" href="#">Axel Gilbert</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a class="button" href="#contact">Contact ↗</a></nav>
+<meta name="description" content="Axel Gilbert, indépendant en ingénierie informatique. Systèmes et réseaux Windows et Linux, DevOps, cloud, sites vitrines et logiciels sur mesure.">
+<link rel="stylesheet" href="style.css">
+<script defer src="motion.js"></script>
+</head>
+<body id="haut">
+<div class="progress"></div>
+<nav class="wrap"><a class="brand" href="#haut"><span>✳</span> Axel Gilbert</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a class="button" href="#contact">Contact <b>↗</b></a></nav>
 <main>
-<header>
-<div><small>Axel Gilbert / Indépendant</small>
-<h1>Ingénierie<br><em>informatique.</em></h1>
-<p>Je conçois et développe des logiciels et des sites web. Mon travail va de l’analyse de vos besoins à la mise en production, en passant par l’architecture et le développement.</p>
-<a class="button" href="#projets">Voir mes projets　↓</a></div>
-<canvas width="1100" height="1100" aria-hidden="true"></canvas>
+<header class="wrap">
+<div class="intro">
+<small>Ingénierie informatique · Indépendant</small>
+<h1><span>Axel</span> <em>Gilbert.</em></h1>
+<p>Je conçois vos sites et logiciels sur mesure. Je m’occupe aussi de l’infrastructure qui les fait tourner, du réseau à la mise en production.</p>
+<div class="actions"><a class="button" href="#projets">Mes projets <b>↓</b></a><a href="#competences">Mes compétences</a></div>
+</div>
+<div class="portrait"><img src="axel.webp" fetchpriority="high" width="1122" height="1402" alt="Axel Gilbert, souriant en polo blanc"></div>
 </header>
-<section id="projets">
-<div class="title"><h2>Projets choisis</h2><small>01 — 03</small></div>
+<section class="wrap" id="projets">
+<h2 data-in>Projets <em>choisis.</em></h2>
 <div class="grid">
-<a href="https://gilbert-piscines.fr/">
-<figure class="pool" aria-hidden="true"><div><svg viewBox="0 0 80 28" fill="none" stroke="currentColor" stroke-width="3"><path d="M1 8Q11 0 21 8T41 8T61 8T81 8M1 20Q11 12 21 20T41 20T61 20T81 20"/></svg>Gilbert<span>PISCINES</span></div></figure>
-<h3>Gilbert Piscines <span>↗</span></h3><p>J’ai réalisé le site vitrine de Gilbert Piscines pour présenter son savoir-faire et faciliter la prise de contact avec de futurs clients.</p><small>Site vitrine · Web</small></a>
-<a href="https://aikip.fr/">
-<figure class="hr" aria-hidden="true"><b>aiKip<span>.</span></b></figure>
-<h3>aiKip <span>↗</span></h3><p>J’ai développé un logiciel de recrutement en mode SaaS. Les équipes RH y publient leurs offres, suivent les candidatures et organisent les entretiens.</p><small>SaaS · Recrutement</small></a>
-<a href="https://github.com/axel-gilbert/mimi">
-<figure class="pink"><svg viewBox="0 0 11 10" aria-hidden="true"><path fill="#f32260" d="M1 1h1V0h2v1h1v1h1V1h1V0h2v1h1v1h1v3h-1v1H9v1H8v1H7v1H6v1H5V9H4V8H3V7H2V6H1V5H0V2h1Z"/><path fill="#fff" d="M2 2h2v1H3v1H2Z"/></svg></figure>
-<h3>Mimi <span>↗</span></h3><p>Une touche suffit pour envoyer un cœur sur l’écran d’un proche. J’ai conçu Mimi pour que les deux ordinateurs communiquent directement sur le réseau local.</p><small>C# · Windows · Réseau local</small></a>
+<a data-in href="https://gilbert-piscines.fr/">
+<figure class="pool"><img src="gilbert.png" alt=""></figure>
+<small>Site vitrine</small><h3>Gilbert Piscines <b>↗</b></h3>
+<p>J’ai conçu le site pour que les visiteurs puissent explorer les réalisations du pisciniste et le contacter pour leur propre projet.</p></a>
+<a data-in href="https://aikip.fr/">
+<figure class="hr"><img src="aikip.png" alt=""></figure>
+<small>SaaS · Ressources humaines</small><h3>aiKip <b>↗</b></h3>
+<p>J’ai développé un logiciel de recrutement qui permet aux équipes RH de publier leurs offres, de suivre les candidatures et de planifier les entretiens au même endroit.</p></a>
+<a data-in href="https://github.com/axel-gilbert/mimi">
+<figure class="heart"><img src="mimi.png" alt=""></figure>
+<small>Windows · Réseau local</small><h3>Mimi <b>↗</b></h3>
+<p>Une touche suffit pour envoyer un cœur sur l’écran d’un proche. Avec Mimi, les deux ordinateurs communiquent directement sur le réseau local.</p></a>
 </div></section>
-<section id="competences"><h2>Compétences</h2>
-<div class="grid"><article><h3>Architecture logicielle</h3><p>Je traduis les étapes d’un métier en fonctionnalités, puis je définis les données et les échanges entre les composants du logiciel.</p><small>Modélisation · API · Python</small></article>
-<article><h3>Développement web</h3><p>Je développe les interfaces et la logique côté serveur, du site vitrine à l’application utilisée au quotidien par toute une équipe.</p><small>Svelte · JavaScript · CSS</small></article>
-<article><h3>Systèmes et réseaux</h3><p>Je développe des applications Windows qui s’intègrent au bureau et échangent des données chiffrées de poste à poste.</p><small>C# · Windows · Pair à pair</small></article></div></section>
+<section id="competences"><div class="wrap expertise">
+<h2 data-in>Mes <em>compétences.</em></h2>
+<div>
+<article data-in><small>01</small><div><h3>Systèmes et réseaux</h3><p>J’administre les serveurs Windows et Linux, configure les réseaux et gère les accès des utilisateurs.</p><small>Windows · Linux · Administration réseau</small></div></article>
+<article data-in><small>02</small><div><h3>DevOps et cloud</h3><p>Je configure les environnements cloud et automatise les tests et les déploiements à chaque évolution du code.</p><small>CI/CD · Cloud · Automatisation</small></div></article>
+<article data-in><small>03</small><div><h3>Sites vitrines</h3><p>Je structure les pages autour des questions de vos clients et développe une interface adaptée au mobile comme à l’ordinateur.</p><small>HTML · CSS · JavaScript</small></div></article>
+<article data-in><small>04</small><div><h3>Logiciels sur mesure</h3><p>Je pars de vos méthodes de travail pour concevoir les écrans, organiser les données et connecter le logiciel à vos outils existants.</p><small>Python · C# · Svelte · API</small></div></article>
+</div></div></section>
 </main>
-<footer id="contact"><div><h2>Un projet <em>en tête ?</em></h2><p>Décrivez-moi ce que vous voulez créer, pour qui et dans quel délai.</p></div><a class="button" href="https://www.linkedin.com/in/axelgilbert/">M’écrire sur LinkedIn ↗</a><a href="https://github.com/axel-gilbert">GitHub ↗</a></footer>
-<script>
-const ctx=document.querySelector('canvas').getContext('2d')
-ctx.translate(550,550)
-const {sin,cos,PI}=Math
-// Anneaux orientés selon la tangente d'un nœud de trèfle.
-function point(t){
- const r=260+103*cos(3*t)
- return [r*cos(2*t),r*sin(2*t),150*sin(3*t)]
-}
-function draw(angle){
- ctx.clearRect(-550,-550,1100,1100)
- const rings=[]
- for(let i=0;i<180;i++){
-  const t=i*PI/90,[x,y,z]=point(t),[a,b,c]=point(t+.001)
-  const dx=a-x,dy=b-y,dz=c-z
-  rings.push({x,y,z,rotation:Math.atan2(dy,dx),scale:Math.abs(dz)/Math.hypot(dx,dy,dz)})
- }
- ctx.save()
- ctx.rotate(angle)
- for(const r of rings.sort((a,b)=>a.z-b.z)){
-  ctx.beginPath()
-  ctx.ellipse(r.x,r.y,Math.max(1,111*r.scale),111,r.rotation,0,2*PI)
-  ctx.strokeStyle='hsl('+(14+r.z*.025)+' 98% '+(42+r.z*.085)+'%)'
-  ctx.lineWidth=5
-  ctx.stroke()
- }
- ctx.restore()
-}
-draw(-.32)
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
- document.addEventListener('pointermove',e=>draw(-.32+.34*(e.clientX/innerWidth-.5)))
-}
-</script>
-</html>
+<footer class="wrap" id="contact">
+<div data-in><small>Contact</small><h2>Un projet <em>en tête ?</em></h2>
+<a class="button" href="https://www.linkedin.com/in/axelgilbert/">M’écrire sur LinkedIn <b>↗</b></a></div>
+<div class="bottom"><strong>Axel Gilbert</strong><a href="https://github.com/axel-gilbert">GitHub ↗</a><a href="#haut">Retour en haut ↑</a></div>
+</footer></body></html>
